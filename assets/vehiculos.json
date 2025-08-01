@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "price": 22000,
+    "hp": 132,
+    "year": 2020,
+    "color": "White",
+    "licensePlate": "ABC-123",
+    "fuelType": "Gasoline",
+    "transmission": "Automatic"
+  },
+  {
+    "id": 2,
+    "brand": "Honda",
+    "model": "Civic",
+    "price": 25000,
+    "hp": 158,
+    "year": 2019,
+    "color": "Black",
+    "licensePlate": "XYZ-789",
+    "fuelType": "Gasoline",
+    "transmission": "Manual"
+  },
+  {
+    "id": 3,
+    "brand": "Ford",
+    "model": "Mustang",
+    "price": 35000,
+    "hp": 310,
+    "year": 2021,
+    "color": "Red",
+    "licensePlate": "FRT-456",
+    "fuelType": "Gasoline",
+    "transmission": "Automatic"
+  }
+]
